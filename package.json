@@ -1,0 +1,33 @@
+{
+  "name": "@agentlaunchopsai/package-script-guard",
+  "version": "1.0.0",
+  "description": "Scan package.json files for install-time scripts and publish-surface risks.",
+  "type": "module",
+  "bin": {
+    "package-script-guard": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "scan": "node src/cli.js ."
+  },
+  "keywords": [
+    "npm",
+    "package-json",
+    "postinstall",
+    "supply-chain",
+    "security",
+    "ci",
+    "linter"
+  ],
+  "author": "AgentLaunchOps",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
